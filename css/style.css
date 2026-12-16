@@ -1,10 +1,3 @@
-/* =========================================
-   MARU GIZATIE - PERSONAL WEBSITE
-   COLORS: BLACK, BLUE, YELLOW, RED, GREEN
-========================================= */
-
-
-/* 1. GENERAL SETTINGS */
 
 * {
     margin: 0;
@@ -52,10 +45,6 @@ textarea,
 select {
     font-family: inherit;
 }
-
-
-/* 2. HEADER */
-
 .header {
     width: 100%;
     position: sticky;
@@ -64,7 +53,6 @@ select {
     background: black;
     border-bottom: 2px solid blue;
 }
-
 .navbar {
     min-height: 80px;
     display: flex;
@@ -72,7 +60,6 @@ select {
     justify-content: space-between;
     gap: 25px;
 }
-
 .logo img {
     width: 55px;
     height: 55px;
@@ -80,7 +67,6 @@ select {
     display: block;
     border-radius: 8px;
 }
-
 .logo span {
     background: linear-gradient(90deg,
             blue,
@@ -90,7 +76,6 @@ select {
     -webkit-background-clip: text;
     color: transparent;
 }
-
 .nav-menu {
     display: flex;
     align-items: center;
@@ -102,12 +87,10 @@ select {
     color: white;
     transition: 0.3s;
 }
-
 .nav-menu a:hover,
 .nav-menu a.active {
     color: yellow;
 }
-
 .menu-toggle {
     display: none;
     background: blue;
@@ -118,7 +101,6 @@ select {
     border-radius: 8px;
     cursor: pointer;
 }
-/* 3. HERO SECTION */
 .hero {
     min-height: 680px;
     display: flex;
@@ -198,7 +180,6 @@ select {
     transform: translateY(-5px);
     box-shadow: 0 0 20px blue;
 }
-/* 4. SOCIAL MEDIA LINKS */
 .social-links {
     display: flex;
     align-items: center;
@@ -245,7 +226,6 @@ select {
     border-color: red;
     box-shadow: 0 0 15px red;
 }
-/* 5. HERO IMAGE */
 .hero-image {
     position: relative;
     display: flex;
@@ -272,7 +252,6 @@ select {
     border-radius: 20px;
     background: black;
 }
-/* 6. GENERAL SECTION */
 .section {
     padding: 100px 0;
 }
@@ -306,7 +285,6 @@ select {
     max-width: 550px;
     margin: 0 auto;
 }
-/* 7. ABOUT SECTION */
 .about {
     background:
         radial-gradient(circle at 90% 20%, blue, transparent 25%),
@@ -338,7 +316,6 @@ select {
     margin-bottom: 20px;
     color: white;
 }
-/* 8. EDUCATION SECTION */
 .education {
     background: black;
 }
@@ -397,7 +374,6 @@ select {
     color: yellow;
     font-weight: 700;
 }
-/* 9. INTERESTS AND HOBBIES */
 .interests {
     background:
         radial-gradient(circle at 0% 50%, blue, transparent 25%),
@@ -439,7 +415,6 @@ select {
     color: white;
     font-size: 14px;
 }
-/* 10. GOALS SECTION */
 .goals {
     background:
         radial-gradient(circle at 50% 100%, red, transparent 35%),
@@ -478,7 +453,6 @@ select {
     color: white;
     font-size: 14px;
 }
-/* 11. GALLERY SECTION */
 .gallery {
     background:
         radial-gradient(circle at 80% 20%, green, transparent 25%),
@@ -502,11 +476,9 @@ select {
     border-color: yellow;
     box-shadow: 0 0 20px green;
 }
-/* 12. BLOG SECTION */
 .blog {
     background: black;
 }
-/* 13. CONTACT SECTION */
 .contact {
     background:
         radial-gradient(circle at 10% 80%, blue, transparent 30%),
@@ -564,7 +536,6 @@ select {
     font-weight: bold;
     text-align: center;
 }
-/* FULL WIDTH FOOTER */
 .footer {
     display: block;
     width: 100vw;
@@ -596,7 +567,6 @@ select {
 .footer-links a:hover {
     color: yellow;
 }
-/* 15. RESPONSIVE DESIGN - TABLETS */
 @media (max-width: 1000px) {
     .nav-menu {
         gap: 12px;
@@ -611,7 +581,6 @@ select {
         gap: 30px;
     }
 }
-/* 16. RESPONSIVE DESIGN - MOBILE */
 @media (max-width: 768px) {
     .navbar {
         min-height: 70px;
@@ -693,7 +662,6 @@ select {
         justify-content: center;
     }
 }
-/* 17. SMALL MOBILE SCREENS */
 @media (max-width: 480px) {
     .hero-text h1 {
         font-size: 36px;
