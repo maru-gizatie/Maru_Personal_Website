@@ -1,21 +1,12 @@
 
-// ==========================================
-// MARU GIZATIE - PERSONAL WEBSITE
-// JAVASCRIPT
-// ==========================================
 document.addEventListener("DOMContentLoaded", function () {
-    // ======================================
-    // 1. MOBILE NAVIGATION
-    // ======================================
     const menuToggle = document.getElementById("menuToggle");
     const navMenu = document.getElementById("navMenu");
     if (menuToggle && navMenu) {
-        // OPEN AND CLOSE MENU
         menuToggle.addEventListener("click", function () {
             navMenu.classList.toggle("active");
             menuToggle.classList.toggle("active");
         });
-        // CLOSE MENU AFTER CLICKING A LINK
         navMenu.querySelectorAll("a").forEach(function (link) {
             link.addEventListener("click", function () {
                 navMenu.classList.remove("active");
@@ -23,9 +14,6 @@ document.addEventListener("DOMContentLoaded", function () {
             });
         });
     }
-    // ======================================
-    // 2. SMOOTH SCROLLING
-    // ======================================
     document.querySelectorAll('a[href^="#"]').forEach(function (link) {
         link.addEventListener("click", function (event) {
             const target = document.querySelector(
@@ -39,9 +27,6 @@ document.addEventListener("DOMContentLoaded", function () {
             }
         });
     });
-    // ======================================
-    // 3. ACTIVE NAVIGATION LINK
-    // ======================================
     const sections = document.querySelectorAll("section[id]");
     const navLinks = document.querySelectorAll("#navMenu a");
     window.addEventListener("scroll", function () {
@@ -59,9 +44,6 @@ document.addEventListener("DOMContentLoaded", function () {
             }
         });
     });
-    // ======================================
-    // 4. SCROLL REVEAL ANIMATION
-    // ======================================
     const revealElements = document.querySelectorAll(
         ".section, .about-card, .interest-card, .hobby-card, .goal-card, .gallery-item, .blog-card"
     );
@@ -81,16 +63,10 @@ document.addEventListener("DOMContentLoaded", function () {
             observer.observe(element);
         });
     }
-    // ======================================
-    // 5. CURRENT YEAR IN FOOTER
-    // ======================================
     const yearElement = document.getElementById("current-year");
     if (yearElement) {
         yearElement.textContent = new Date().getFullYear();
     }
-    // ======================================
-    // 6. BACK TO TOP BUTTON
-    // ======================================
     const backToTop = document.querySelector(".back-to-top");
     if (backToTop) {
         window.addEventListener("scroll", function () {
@@ -106,15 +82,11 @@ document.addEventListener("DOMContentLoaded", function () {
             });
         });
     }
-    // ======================================
-    // 7. CONTACT FORM VALIDATION
-    // ======================================
     const contactForm = document.getElementById("contactForm");
     const formMessage = document.getElementById("formMessage");
     if (contactForm && formMessage) {
         contactForm.addEventListener("submit", function (event) {
             event.preventDefault();
-            // GET FORM VALUES
             const name = contactForm.elements["name"].value.trim();
             const studentID = contactForm.elements["student_id"].value.trim();
             const gender = contactForm.elements["gender"].value;
@@ -123,12 +95,10 @@ document.addEventListener("DOMContentLoaded", function () {
             const email = contactForm.elements["email"].value.trim();
             const subject = contactForm.elements["subject"].value.trim();
             const message = contactForm.elements["message"].value.trim();
-            // 1. FULL NAME VALIDATION
             if (!/^[A-Za-z ]+$/.test(name)) {
                 showMessage("Please enter a valid full name.", "red");
                 return;
             }
-            // 2. STUDENT ID VALIDATION (OPTIONAL)
             if (studentID !== "" && !/^[A-Za-z]+[0-9]+$/.test(studentID)) {
                 showMessage(
                     "Student ID must contain letters followed by numbers. Example: bdu1702292",
@@ -136,12 +106,10 @@ document.addEventListener("DOMContentLoaded", function () {
                 );
                 return;
             }
-            // 3. GENDER VALIDATION
             if (!gender) {
                 showMessage("Please select your gender.", "red");
                 return;
             }
-            // 4. AGE VALIDATION
             const userAge = Number(age);
             if (
                 age === "" ||
@@ -155,15 +123,13 @@ document.addEventListener("DOMContentLoaded", function () {
                 );
                 return;
             }
-            // 5. PHONE NUMBER VALIDATION
-            if (!/^(09|07)[0-9]{8}$/.test(phone)) {
+            if (!/^N(09|07)[0-9]{8}$/.test(phone)) {
                 showMessage(
                     "Phone number must start with 09 or 07 and contain 10 digits.",
                     "red"
                 );
                 return;
             }
-            // 6. EMAIL VALIDATION
             if (!/^[A-Za-z0-9._%+-]+@(gmail\.com|yahoo\.com)$/i.test(email)) {
                 showMessage(
                     "Please enter a valid Gmail or Yahoo email address.",
@@ -171,7 +137,6 @@ document.addEventListener("DOMContentLoaded", function () {
                 );
                 return;
             }
-            // 7. SUBJECT VALIDATION
             if (subject.length < 3) {
                 showMessage(
                     "Subject must contain at least 3 characters.",
@@ -179,7 +144,6 @@ document.addEventListener("DOMContentLoaded", function () {
                 );
                 return;
             }
-            // 8. MESSAGE VALIDATIon
             if (message.length < 10) {
                 showMessage(
                     "Your message must contain at least 10 characters.",
@@ -187,17 +151,13 @@ document.addEventListener("DOMContentLoaded", function () {
                 );
                 return;
             }
-            // 9. SUCCESS MESSAGE
             showMessage(
                 "Your message has been validated successfully!",
                 "green"
             );
-            // RESET FORM
+     
             contactForm.reset();
         });
-        // ==================================
-        // MESSAGE DISPLAY FUNCTION
-        // ==================================
         function showMessage(text, color) {
             formMessage.textContent = text;
             formMessage.style.color = color;
