@@ -1,0 +1,728 @@
+/* =========================================
+   MARU GIZATIE - PERSONAL WEBSITE
+   COLORS: BLACK, BLUE, YELLOW, RED, GREEN
+========================================= */
+
+
+/* 1. GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+html {
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    background: black;
+    color: white;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+section {
+    position: relative;
+    overflow: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button,
+input,
+textarea,
+select {
+    font-family: inherit;
+}
+
+
+/* 2. HEADER */
+
+.header {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: black;
+    border-bottom: 2px solid blue;
+}
+
+.navbar {
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    display: block;
+    border-radius: 8px;
+}
+
+.logo span {
+    background: linear-gradient(90deg,
+            blue,
+            green,
+            yellow,
+            red);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 19px;
+}
+.nav-menu a {
+    font-size: 13px;
+    font-weight: 600;
+    color: white;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: yellow;
+}
+
+.menu-toggle {
+    display: none;
+    background: blue;
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    font-size: 22px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+/* 3. HERO SECTION */
+.hero {
+    min-height: 680px;
+    display: flex;
+    align-items: center;
+    background:
+        radial-gradient(circle at 10% 20%, blue, transparent 35%),
+        radial-gradient(circle at 90% 80%, green, transparent 30%),
+        black;
+}
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 60px;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+.welcome {
+    color: yellow;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+.hero-text h1 {
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.2;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+.hero-text h1 span {
+    background: linear-gradient(90deg,
+            blue,
+            green,
+            yellow,
+            red);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+.hero-text h2 {
+    color: green;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+.hero-text p {
+    color: white;
+    max-width: 600px;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.primary-btn {
+    background: linear-gradient(100deg,
+            blue,
+            green,
+            yellow);
+    color: black;
+    border: 2px solid blue;
+}
+.secondary-btn {
+    border: 2px solid red;
+    color: white;
+}
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px blue;
+}
+/* 4. SOCIAL MEDIA LINKS */
+.social-links {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 25px;
+}
+.social-links a {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #151515;
+    border: 2px solid #333;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+.social-links img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+}
+.social-links a:hover {
+    transform: translateY(-6px);
+    background: #222;
+    border-color: #3285ff;
+    box-shadow: 0 0 15px #3285ff;
+}
+.social-links a:hover img {
+    transform: scale(1.15);
+}
+.social-links a:nth-child(1):hover {
+    border-color: yellow;
+    box-shadow: 0 0 15px yellow;
+}
+.social-links a:nth-child(2):hover {
+    border-color: blue;
+    box-shadow: 0 0 15px blue;
+}
+.social-links a:nth-child(3):hover {
+    border-color: red;
+    box-shadow: 0 0 15px red;
+}
+/* 5. HERO IMAGE */
+.hero-image {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+.image-frame {
+    width: 340px;
+    height: 420px;
+    padding: 7px;
+    border-radius: 25px;
+    background: linear-gradient(135deg,
+            blue,
+            green,
+            yellow,
+            red);
+    box-shadow:
+        0 0 30px blue,
+        0 0 50px green;
+}
+.image-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+    background: black;
+}
+/* 6. GENERAL SECTION */
+.section {
+    padding: 100px 0;
+}
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 55px;
+    padding: 0 15px;
+}
+.section-tag {
+    color: green;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+.section-heading h2 {
+    font-size: 40px;
+    font-weight: 800;
+    color: yellow;
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+.section-heading h2 span {
+    color: green;
+}
+.section-heading p {
+    color: white;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 550px;
+    margin: 0 auto;
+}
+/* 7. ABOUT SECTION */
+.about {
+    background:
+        radial-gradient(circle at 90% 20%, blue, transparent 25%),
+        black;
+}
+.about-content {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    align-items: center;
+    gap: 55px;
+}
+.about-image {
+    border: 3px solid green;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 0 25px blue;
+}
+.about-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+.about-text h3 {
+    font-size: 28px;
+    color: yellow;
+    margin-bottom: 20px;
+}
+.about-text p {
+    margin-bottom: 20px;
+    color: white;
+}
+/* 8. EDUCATION SECTION */
+.education {
+    background: black;
+}
+.education-card {
+    max-width: 850px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 35px;
+    border: 2px solid blue;
+    border-radius: 15px;
+    background: linear-gradient(120deg,
+            blue,
+            black 50%,
+            green);
+    transition: 0.3s;
+}
+.education-card:hover {
+    border-color: yellow;
+    transform: translateY(-5px);
+}
+.education-icon {
+    width: 100px;
+    height: 100px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid blue;
+    border-radius: 50%;
+    padding: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 15px blue;
+}
+.education-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.3s ease;
+}
+.education-icon:hover img {
+    transform: scale(1.15);
+}
+.education-card h3 {
+    color: yellow;
+    margin-bottom: 10px;
+}
+.education-card p {
+    color: white;
+}
+.education-card span {
+    display: inline-block;
+    margin-top: 15px;
+    color: yellow;
+    font-weight: 700;
+}
+/* 9. INTERESTS AND HOBBIES */
+.interests {
+    background:
+        radial-gradient(circle at 0% 50%, blue, transparent 25%),
+        black;
+}
+.hobbies {
+    background:
+        radial-gradient(circle at 100% 50%, green, transparent 25%),
+        black;
+}
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+.info-card {
+    padding: 30px 22px;
+    background: black;
+    border: 1px solid blue;
+    border-radius: 15px;
+    transition: 0.35s;
+}
+.info-card:hover {
+    transform: translateY(-10px);
+    border-color: yellow;
+    box-shadow: 0 0 22px blue;
+}
+.card-icon {
+    font-size: 38px;
+    display: block;
+    margin-bottom: 18px;
+}
+.info-card h3 {
+    color: yellow;
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+.info-card p {
+    color: white;
+    font-size: 14px;
+}
+/* 10. GOALS SECTION */
+.goals {
+    background:
+        radial-gradient(circle at 50% 100%, red, transparent 35%),
+        black;
+}
+.goals-content {
+    max-width: 850px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+.goal-item {
+    display: flex;
+    gap: 20px;
+    padding: 25px;
+    border: 1px solid green;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+.goal-item:hover {
+    border-color: yellow;
+    background: blue;
+    transform: translateY(-5px);
+}
+.goal-item span {
+    font-size: 25px;
+    font-weight: 800;
+    color: yellow;
+}
+.goal-item h3 {
+    color: white;
+    margin-bottom: 8px;
+}
+.goal-item p {
+    color: white;
+    font-size: 14px;
+}
+/* 11. GALLERY SECTION */
+.gallery {
+    background:
+        radial-gradient(circle at 80% 20%, green, transparent 25%),
+        black;
+}
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.gallery-grid img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border: 3px solid blue;
+    border-radius: 15px;
+    transition: 0.35s;
+}
+.gallery-grid img:hover {
+    transform: scale(1.04);
+    border-color: yellow;
+    box-shadow: 0 0 20px green;
+}
+/* 12. BLOG SECTION */
+.blog {
+    background: black;
+}
+/* 13. CONTACT SECTION */
+.contact {
+    background:
+        radial-gradient(circle at 10% 80%, blue, transparent 30%),
+        radial-gradient(circle at 90% 10%, red, transparent 25%),
+        black;
+}
+.contact-content {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 45px;
+    max-width: 950px;
+    margin: auto;
+}
+.contact-info h3 {
+    font-size: 27px;
+    color: yellow;
+    margin-bottom: 20px;
+}
+.contact-info p {
+    margin-bottom: 20px;
+}
+.contact-info strong {
+    color: green;
+}
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+    width: 100%;
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px solid blue;
+    outline: none;
+    background: black;
+    color: white;
+    font-size: 15px;
+}
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form select:focus {
+    border-color: yellow;
+    box-shadow: 0 0 12px blue;
+}
+.contact-form button {
+    border: none;
+    font-size: 15px;
+}
+#formMessage {
+    margin-top: 15px;
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+/* FULL WIDTH FOOTER */
+.footer {
+    display: block;
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    padding: 30px 0;
+    background: black;
+    border-top: 2px solid blue;
+    text-align: center;
+}
+.footer-content {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+.footer-links a {
+    color: green;
+}
+.footer-links a:hover {
+    color: yellow;
+}
+/* 15. RESPONSIVE DESIGN - TABLETS */
+@media (max-width: 1000px) {
+    .nav-menu {
+        gap: 12px;
+    }
+    .nav-menu a {
+        font-size: 11px;
+    }
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .hero-content {
+        gap: 30px;
+    }
+}
+/* 16. RESPONSIVE DESIGN - MOBILE */
+@media (max-width: 768px) {
+    .navbar {
+        min-height: 70px;
+    }
+    .menu-toggle {
+        display: block;
+    }
+    .nav-menu {
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: black;
+        border-bottom: 2px solid blue;
+        display: none;
+        flex-direction: column;
+        padding: 25px;
+        gap: 20px;
+    }
+    .nav-menu.active {
+        display: flex;
+    }
+    .nav-menu a {
+        font-size: 15px;
+    }
+    .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .hero-text p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .hero-buttons,
+    .social-links {
+        justify-content: center;
+    }
+    .hero-image {
+        margin-top: 30px;
+    }
+    .image-frame {
+        width: 280px;
+        height: 350px;
+    }
+    .floating-card {
+        right: 0;
+    }
+    .about-content,
+    .contact-content {
+        grid-template-columns: 1fr;
+    }
+    .about-image {
+        max-width: 400px;
+        margin: auto;
+        width: 100%;
+    }
+    .goals-content {
+        grid-template-columns: 1fr;
+    }
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .section {
+        padding: 75px 0;
+    }
+    .social-links {
+        gap: 14px;
+    }
+    .social-links a {
+        width: 43px;
+        height: 43px;
+    }
+    .social-links img {
+        width: 21px;
+        height: 21px;
+    }
+    .footer-content {
+        flex-direction: column;
+        justify-content: center;
+    }
+}
+/* 17. SMALL MOBILE SCREENS */
+@media (max-width: 480px) {
+    .hero-text h1 {
+        font-size: 36px;
+    }
+    .hero-text h2 {
+        font-size: 19px;
+    }
+    .card-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+    .section-heading h2 {
+        font-size: 30px;
+    }
+    .section-heading p {
+        font-size: 14px;
+    }
+    .education-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero-buttons {
+        flex-direction: column;
+    }
+    .hero-buttons .btn {
+        width: 100%;
+    }
+    .footer-links {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
